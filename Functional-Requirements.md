@@ -23,14 +23,14 @@
 |19| User should be able to set auto page turn feature in the music viewer| high | none|
 |20| User should be able to highlight portions of their sheet music/tabs| high | none|
 |21| User should be able to make comments on certain portions of their sheet music/tabs| high | none|
-|21| User won't see ads with an upgraded account | high | none|
-|22| User should be able to add music others upload to their library if they have an upgraded account| high | none|
-|23| User should be able to record/upload audio or video to track progress of songs| high | none|
-|24| User should be able to upload a playthrough of a song to attach to a public music upload if desired| high | none|
-|25| User should be able to change font size or zoom of sheet music/tab| high | none|
-|26| User should be able to choose themes  | high | (dark/light or night/day)|
-|27| User should be able to print music that is in their library | high | none|
-|28| User should be able to rate other user's uploaded music | high | none|
+|22| User won't see ads with an upgraded account | high | none|
+|23| User should be able to add music others upload to their library if they have an upgraded account| high | none|
+|24| User should be able to record/upload audio or video to track progress of songs| high | none|
+|25| User should be able to upload a playthrough of a song to attach to a public music upload if desired| high | none|
+|26| User should be able to change font size or zoom of sheet music/tab| high | none|
+|27| User should be able to choose themes  | high | (dark/light or night/day)|
+|28| User should be able to print music that is in their library | high | none|
+|29| User should be able to rate other user's uploaded music | high | none|
 
 
 
